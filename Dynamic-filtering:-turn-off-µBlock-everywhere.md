@@ -1,0 +1,1 @@
+Moved to [Dynamic filtering: turn off uBlock everywhere](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-turn-off-uBlock-everywhere).
